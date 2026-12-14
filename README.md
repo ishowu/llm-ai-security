@@ -1,6 +1,3 @@
-# llm-ai-security
-A practical research portfolio exploring LLM application security and AI red-team testing.
-
 # LLM & AI Security Research
 
 A practical AI security research portfolio focused on identifying, analyzing, and documenting vulnerabilities in Large Language Model (LLM) applications and autonomous AI agents.
